@@ -51,7 +51,7 @@ class DFAWordTester(Problem):
             else:
                 raise ValueError(f"Invalid transition line: {line}")
 
-        words = args.check.split(',')
+        words = [word.strip() for word in args.check.split(',') if word.strip()]
 
         results = []
         for word in words:

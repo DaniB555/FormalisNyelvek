@@ -7,18 +7,21 @@ class Problem(object):
 
     def initialize_parser(self, parser: argparse.ArgumentParser):
         """
-        Initialize the parser with the necessary arguments
+        Initialize the parser with the necessary arguments.
+        Subclasses override this to register their CLI flags.
         """
-        raise NotImplementedError
-    
+        return None
+
     def is_chosen_problem(self, args):
         """
-        Check if the problem is chosen
+        Return True when the current CLI arguments select this problem.
+        Base implementation leaves the problem unselected.
         """
-        raise NotImplementedError
+        return False
 
     def run(self, args):
         """
-        Run the problem
+        Run the problem.
+        Subclasses must override this method with the actual algorithm.
         """
-        raise NotImplementedError
+        raise NotImplementedError("A problem implementation must override run().")
