@@ -1,0 +1,7 @@
+10-15 10:18:51.254   221   221 I lowmemorykiller: Process started
+10-15 10:18:51.300   222   223 E ActivityManager: Failure in HashMap.java:500 and Foo_2.java:17 Thread crashed
+10-15 10:18:52.100   222   222 E ActivityManager: Another error in Thread pool
+10-16 10:18:51.100   224   224 W PackageManager: Warning
+10-16 10:18:51.200   224   225 D Player: ExoPlayer started
+10-16 10:18:51.300   225   225 E Runtime: Error in Bar.java:12
+10-16 10:18:52.000   225   225 E Runtime: Second error
