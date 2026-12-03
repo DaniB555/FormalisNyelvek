@@ -1,0 +1,15 @@
+root "C:/Letöltések"
+
+for each file where ext in [".jpg", ".png"] {
+    move to "C:/Kepek"
+}
+
+for each file where ext == ".pdf" and size < 1 TB {
+    move to "C:/Dokumentumok/Nagy"
+}
+
+for each file where name contains "temp" {
+    delete
+}
+
+report
